@@ -4,8 +4,8 @@ import robotics.*;
 
 % ---- Define DH Parameters ----
 % [theta d a alpha]
-L1 = 0.3;   % Link 1 length (shoulder)
-L2 = 0.3;   % Link 2 length (elbow)
+L1 = 0.2;   % Link 1 length (shoulder)
+L2 = 0.4;   % Link 2 length (elbow)
 L3 = 0.2;   % Link 3 length (wrist link)
 
 % Create a rigid body tree
