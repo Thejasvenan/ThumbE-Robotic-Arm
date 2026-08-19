@@ -1,9 +1,9 @@
 import numpy as np
 
 # Candidate Link Parameters (meters)
-d1 = 0.20  # Base to shoulder
-a2 = 0.45  # Upper arm
-a3 = 0.40  # Forearm
+d1 = 0.345 # Base to shoulder
+a2 = 0.44  # Upper arm
+a3 = 0.43  # Forearm
 a4 = 0.15  # Tool / TCP offset
 
 def compute_fk_geometric(theta1, theta2, theta3, theta4):
