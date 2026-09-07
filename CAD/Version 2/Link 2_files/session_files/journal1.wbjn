@@ -1,0 +1,40 @@
+# encoding: utf-8
+# 2026 R1
+SetScriptVersion(Version="26.1.174")
+template1 = GetTemplate(
+    TemplateName="Static Structural",
+    Solver="ANSYS")
+system1 = template1.CreateSystem()
+favorites1 = EngData.LoadFavoriteItems()
+library1 = EngData.OpenLibrary(
+    Name="General Materials",
+    Source="General_Materials.xml")
+engineeringData1 = system1.GetContainer(ComponentName="Engineering Data")
+matl1 = engineeringData1.ImportMaterial(
+    Name="Aluminum Alloy",
+    Source="General_Materials.xml")
+material1 = engineeringData1.GetMaterial(Name="Structural Steel")
+material1.SetSuppression(Suppressed=True)
+geometry1 = system1.GetContainer(ComponentName="Geometry")
+geometry1.Edit(IsDiscoveryGeometry=True)
+geometry1.Exit()
+modelComponent1 = system1.GetComponent(Name="Model")
+modelComponent1.Update(AllDependencies=True)
+Update()
+Refresh()
+model1 = system1.GetContainer(ComponentName="Model")
+model1.Edit()
+Refresh()
+Update()
+setup1 = system1.GetContainer(ComponentName="Setup")
+setup1.Edit()
+results1 = system1.GetContainer(ComponentName="Results")
+results1.Edit()
+results1.Edit()
+geometry1.Edit(IsDiscoveryGeometry=True)
+geometry1.Exit()
+geometry1.SetFile(FilePath=GetAbsoluteUserPathName("Semester 5/Mechatronic System Design Project/Design/CAD/Version 2/Link 2.x_t"))
+geometry1.UpdateCAD()
+geometry1.UpdateCAD()
+model1.Exit()
+Save(Overwrite=True)

@@ -1,0 +1,16 @@
+# encoding: utf-8
+# 2026 R1
+SetScriptVersion(Version="26.1.174")
+system1 = GetSystem(Name="SYS")
+geometry1 = system1.GetContainer(ComponentName="Geometry")
+geometry1.UpdateCAD()
+setup1 = system1.GetContainer(ComponentName="Setup")
+setup1.Edit()
+geometry1.UpdateCAD()
+geometry1.UpdateCAD()
+geometry1.UpdateCAD()
+model1 = system1.GetContainer(ComponentName="Model")
+model1.Exit()
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
