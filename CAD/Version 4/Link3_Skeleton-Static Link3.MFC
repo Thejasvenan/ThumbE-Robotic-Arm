@@ -1,0 +1,16 @@
+[StartTime]
+Link3_Skeleton-Static Link3.MFC=1s
+[SolverState]
+Link3_Skeleton-Static Link3.MFC=2
+[MainFrame]
+Link3_Skeleton-Static Link3.MFC=MCAAAAAAAAAAAAAABAAAAAAAPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPBKCAAAAAMKBAAAAAJAEAAAAAPHCAAAAA
+[ShowMin]
+Link3_Skeleton-Static Link3.MFC=No
+[SolverType]
+Link3_Skeleton-Static Link3.MFC=Linear Analysis
+[StudyType]
+Link3_Skeleton-Static Link3.MFC=0
+[StudyName]
+Link3_Skeleton-Static Link3.MFC=Static Link3
+[Solver]
+Link3_Skeleton-Static Link3.MFC=Sparse

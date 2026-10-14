@@ -1,0 +1,20 @@
+Constrained Instances: 'Payload_V3-1', 'Payload_V3-1', 'Dummy_Gripper_V3-1', 'Dummy_Gripper_V3-1'
+Constraint Name: Width15
+Error Details: Constraint is not supported. The constraint has been ignored.
+---------------------------------------------------------------------------------
+Constrained Instances: 'Payload_V3-1', 'Payload_V3-1', 'Dummy_Gripper_V3-1', 'Dummy_Gripper_V3-1'
+Constraint Name: Width16
+Error Details: Constraint is not supported. The constraint has been ignored.
+---------------------------------------------------------------------------------
+Constrained Instances: 'Link 2_V3-1', 'Link 2_V3-1', 'Shoulder_Pivot_V3-1', 'Shoulder_Pivot_V3-1'
+Constraint Name: Width17
+Error Details: Constraint is not supported. The constraint has been ignored.
+---------------------------------------------------------------------------------
+Constrained Instances: 'Assem1^Robot_Arm_Assembly_V3-1/Link 4_V3-1', 'Assem1^Robot_Arm_Assembly_V3-1/Link 4_V3-1', 'Dummy_Gripper_V3-1', 'Dummy_Gripper_V3-1'
+Constraint Name: Width18
+Error Details: Constraint is not supported. The constraint has been ignored.
+---------------------------------------------------------------------------------
+Constrained Instances: 'Assem1^Robot_Arm_Assembly_V3-1/Link 4_V3-1', 'Assem1^Robot_Arm_Assembly_V3-1/Link 4_V3-1', 'Dummy_Gripper_V3-1', 'Dummy_Gripper_V3-1'
+Constraint Name: Width19
+Error Details: Constraint is not supported. The constraint has been ignored.
+---------------------------------------------------------------------------------

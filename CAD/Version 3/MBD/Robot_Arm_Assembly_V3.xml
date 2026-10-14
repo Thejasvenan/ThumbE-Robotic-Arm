@@ -1,0 +1,749 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="09/17/26||16:44:47" using="Simscape Multibody Link Version 7.4" from="SolidWorks 28.2.0"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="Robot_Arm_Assembly_V3" uid="Robot_Arm_Assembly_V3" version="817">
+<AssemblyFile name="Robot_Arm_Assembly_V3.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="Dummy_Motor_V3-2" uid="Dummy_Motor_V3-2" entityUid="Dummy_Motor_V3*:*J4 Motor">
+<Transform>
+<Rotation>-0.15347484337986489 -0.98756710263741931 0.034010149041998256 -0.21635227236337359 1.7831600836994681e-15 -0.97631536618205728 0.96417693744080546 -0.15719802094279997 -0.21366238676691893</Rotation>
+<Translation>0.15625714759434034 0.40116227337211974 -0.47274398284674002</Translation>
+</Transform>
+</Instance>
+<Instance name="Dummy_Motor_V3-3" uid="Dummy_Motor_V3-3" entityUid="Dummy_Motor_V3*:*J3 Motor">
+<Transform>
+<Rotation>0.12583880747076154 0.98756710263741931 0.094211529669511893 0.59931753023656598 -3.0520402271050309e-15 -0.80051139776466851 -0.7905587217186838 0.15719802094279914 -0.59186627689553961</Rotation>
+<Translation>-0.024218569983686204 0.37326635489110538 -0.22953556790844099</Translation>
+</Transform>
+</Instance>
+<Instance name="Link 3_V3-1" uid="Link 3_V3-1" entityUid="Link 3_V3*:*Default&lt;As Machined&gt;">
+<Transform>
+<Rotation>0.15635675262511539 -0.016241419176287929 0.98756710263742009 0.10331821659636381 0.9946483529968505 5.0643955698934123e-16 -0.98228199211218148 0.10203367181373633 0.15719802094279506</Rotation>
+<Translation>0.08577063085807507 0.38721431413161428 -0.34799581495873338</Translation>
+</Transform>
+</Instance>
+<Instance name="Link 1_V3-1" uid="Link 1_V3-1" grounded="true" entityUid="Link 1_V3*:*Default&lt;As Machined&gt;">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Link 2_V3-1" uid="Link 2_V3-1" entityUid="Link 2_V3*:*Default&lt;As Machined&gt;">
+<Transform>
+<Rotation>0.11876425821884029 0.10298674069054468 -0.98756710263741931 0.6551401860715439 -0.75550733722058772 -6.5225602696727947e-16 -0.74611419204024765 -0.64699489538001431 -0.15719802094279961</Rotation>
+<Translation>0.017220817441731526 0.27499532698037366 -0.10818655784583603</Translation>
+</Transform>
+</Instance>
+<Instance name="Dummy_Motor_V3-4" uid="Dummy_Motor_V3-4" entityUid="Dummy_Motor_V3*:*J1_J2 Motor">
+<Transform>
+<Rotation>0.80639307079952316 0 -0.59137992472395884 0 1 0 0.59137992472395884 0 0.80639307079952316</Rotation>
+<Translation>0 0.094999999999999779 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Shoulder_Pivot_V3-1" uid="Shoulder_Pivot_V3-1" entityUid="Shoulder_Pivot_V3*:*Default">
+<Transform>
+<Rotation>-0.15719802094280119 1.0944067586474816e-15 -0.98756710263741898 -1.4725862460735072e-16 1 1.1316248992275531e-15 0.98756710263741898 3.2331696785002094e-16 -0.15719802094280119</Rotation>
+<Translation>0 0.14499999999999977 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Dummy_Gripper_V3-1" uid="Dummy_Gripper_V3-1" entityUid="Dummy_Gripper_V3*:*Default">
+<Transform>
+<Rotation>-0.9875671026374192 0.15248217916640688 -0.03821521719154454 6.3837823915946501e-16 -0.24310240652106713 -0.97000062883673743 -0.15719802094280039 -0.95794071057677155 0.24007993925219409</Rotation>
+<Translation>0.075448586117373637 0.35748793483381908 -0.47462774112896466</Translation>
+</Transform>
+</Instance>
+<Instance name="Dummy_Motor_V3-1" uid="Dummy_Motor_V3-1" entityUid="Dummy_Motor_V3*:*J1_J2 Motor">
+<Transform>
+<Rotation>-0.11387466288110636 -0.98756710263741909 0.1083687175436145 -0.68937711107092758 1.2207681157070334e-15 -0.7244026495889575 0.71539622579743622 -0.15719802094280108 -0.68080615620487039</Rotation>
+<Translation>0.071499858230948829 0.17999999999999969 0.011381136716258658</Translation>
+</Transform>
+</Instance>
+<Instance name="Payload_V3-1" uid="Payload_V3-1" entityUid="Payload_V3*:*Default">
+<Transform>
+<Rotation>-0.98756710263741909 -0.15248217916640672 0.038215217191545081 1.0824674490095274e-15 0.2431024065210681 0.97000062883673699 -0.15719802094280039 0.9579407105767711 -0.24007993925219506</Rotation>
+<Translation>0.073728901343754219 0.31383790653616539 -0.46382414386261628</Translation>
+</Transform>
+</Instance>
+<Instance name="Assem1^Robot_Arm_Assembly_V3-1" uid="Assem1^Robot_Arm_Assembly_V3-1" entityUid="Assem1^Robot_Arm_Assembly_V3" rigid="true">
+<Transform>
+<Rotation>0.98756710263741898 -0.11088390575190164 0.11142700405887587 -8.257283745649597e-15 -0.70883210482291004 -0.70537723749233849 0.15719802094280114 0.69660735469669455 -0.7000192680163454</Rotation>
+<Translation>0.090030015384416656 0.69412248865027204 -0.56559669714888705</Translation>
+</Transform>
+<Instance name="Link 4_V3-1" uid="Link 4_V3-1" entityUid="Link 4_V3*:*Default&lt;As Machined&gt;">
+<Transform>
+<Rotation>7.2511441295830537e-15 0.99999999999999989 -8.3266726846886741e-16 0.85904649135745803 -5.7870375158586285e-15 0.51189757343285114 0.51189757343285103 -4.4547698863084406e-15 -0.8590464913574577</Rotation>
+<Translation>1.0547118733938987e-15 0.29076936136595133 0.16438519638148358</Translation>
+</Transform>
+</Instance>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Concentric name="Concentric23">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Shoulder_Pivot_V3-1</Uid>
+</InstancePath>
+<Position>0 0.035000000000000003 0.019999999999999997</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Dummy_Motor_V3-1</Uid>
+</InstancePath>
+<Position>0 0.060000000000000005 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident49">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Dummy_Gripper_V3-1</Uid>
+</InstancePath>
+<Position>0 0 0.030000000000000027</Position>
+<Axis>0 0 1.0000000000000002</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Payload_V3-1</Uid>
+</InstancePath>
+<Position>0 0 0.015000000000000013</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident17">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 3_V3-1</Uid>
+</InstancePath>
+<Position>0.15000000000000013 0.0098000000000000309 0.014999999999999979</Position>
+<Axis>0 1.8041124150158794e-16 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Dummy_Motor_V3-2</Uid>
+</InstancePath>
+<Position>0 0.035000000000000003 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident40">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 2_V3-1</Uid>
+</InstancePath>
+<Position>0.16500000000000004 0.0097999999999999754 0.015000000000000003</Position>
+<Axis>0 -1.8041124150158794e-16 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Dummy_Motor_V3-3</Uid>
+</InstancePath>
+<Position>0 0.044999999999999991 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric41">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Shoulder_Pivot_V3-1</Uid>
+</InstancePath>
+<Position>0 0.035000000000000003 0.019999999999999997</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Link 2_V3-1</Uid>
+</InstancePath>
+<Position>-0.14500000000000002 0 -0.014999999999999999</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Angle name="LimitAngle6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Shoulder_Pivot_V3-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 2_V3-1</Uid>
+</InstancePath>
+<Position>-0.16500000000000004 -0.0098000000000000309 0.0098000000000000032</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Angle>
+<Coincident name="Coincident52">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 2_V3-1</Uid>
+</InstancePath>
+<Position>0.16500000000000004 -0.0097999999999999754 -0.012400000000000001</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Dummy_Motor_V3-1</Uid>
+</InstancePath>
+<Position>0 0.060000000000000005 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric42">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Link 3_V3-1</Uid>
+</InstancePath>
+<Position>-0.13500000000000006 0 -0.014999999999999993</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Link 2_V3-1</Uid>
+</InstancePath>
+<Position>0.15000000000000002 0 -0.014999999999999993</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident53">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 2_V3-1</Uid>
+</InstancePath>
+<Position>0.16499999999999998 -0.0097999999999999476 -0.015000000000000006</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 3_V3-1</Uid>
+</InstancePath>
+<Position>0.15000000000000013 -0.0097999999999999754 -0.01500000000000002</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Angle name="LimitAngle7">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 2_V3-1</Uid>
+</InstancePath>
+<Position>0.16500000000000004 -0.0097999999999999754 0.0098000000000000032</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 3_V3-1</Uid>
+</InstancePath>
+<Position>-0.15000000000000008 -0.0097999999999999754 -0.0097999999999999962</Position>
+<Axis>-1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Angle>
+<Concentric name="Concentric43">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Dummy_Motor_V3-3</Uid>
+</InstancePath>
+<Position>0 0.054999999999999993 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Link 3_V3-1</Uid>
+</InstancePath>
+<Position>-0.13500000000000006 0 -0.014999999999999993</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric21">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Dummy_Motor_V3-4</Uid>
+</InstancePath>
+<Position>0 0.050000000000000017 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Link 1_V3-1</Uid>
+</InstancePath>
+<Position>0 0.155 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident54">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 1_V3-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Robot_Arm_Assembly_V3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident55">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 1_V3-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Robot_Arm_Assembly_V3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident56">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 1_V3-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Robot_Arm_Assembly_V3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident57">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 1_V3-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Robot_Arm_Assembly_V3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric44">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Shoulder_Pivot_V3-1</Uid>
+</InstancePath>
+<Position>0 0.01999999999999999 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Link 1_V3-1</Uid>
+</InstancePath>
+<Position>0 0.155 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident58">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 1_V3-1</Uid>
+</InstancePath>
+<Position>0 0.155 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Shoulder_Pivot_V3-1</Uid>
+</InstancePath>
+<Position>0 0.010000000000000009 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Angle name="LimitAngle8">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 1_V3-1</Uid>
+</InstancePath>
+<Position>0.099999999999999992 -0.01 -0.10000000000000001</Position>
+<Axis>1 0 -2.0816681711721685e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Shoulder_Pivot_V3-1</Uid>
+</InstancePath>
+<Position>0 0.035000000000000031 -0.014999999999999996</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Angle>
+<Coincident name="Coincident59">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Shoulder_Pivot_V3-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Dummy_Motor_V3-4</Uid>
+</InstancePath>
+<Position>0 0.050000000000000017 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident60">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem1^Robot_Arm_Assembly_V3-1</Uid>
+<Uid>Link 4_V3-1</Uid>
+</InstancePath>
+<Position>0.034999999999999976 -0.0098000000000000032 -0.0097999999999999754</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Dummy_Gripper_V3-1</Uid>
+</InstancePath>
+<Position>0 0 0.019999999999999962</Position>
+<Axis>0 0 -1.0000000000000002</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric45">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Assem1^Robot_Arm_Assembly_V3-1</Uid>
+<Uid>Link 4_V3-1</Uid>
+</InstancePath>
+<Position>-0.029999999999999971 0.014999999999999999 0</Position>
+<Axis>0 -1 -1.9428902930940239e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Link 3_V3-1</Uid>
+</InstancePath>
+<Position>0.13500000000000012 0 -0.015000000000000006</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident61">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 3_V3-1</Uid>
+</InstancePath>
+<Position>0.15000000000000013 -0.0097999999999999754 -0.01500000000000002</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem1^Robot_Arm_Assembly_V3-1</Uid>
+<Uid>Link 4_V3-1</Uid>
+</InstancePath>
+<Position>0.034999999999999976 0.014999999999999999 -0.0097999999999999754</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Angle name="LimitAngle9">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 3_V3-1</Uid>
+</InstancePath>
+<Position>0.15000000000000013 -0.0097999999999999754 -0.009800000000000024</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem1^Robot_Arm_Assembly_V3-1</Uid>
+<Uid>Link 4_V3-1</Uid>
+</InstancePath>
+<Position>-0.035000000000000087 -0.0098000000000000032 -0.0098000000000000309</Position>
+<Axis>-1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Angle>
+<Concentric name="Concentric46">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Link 3_V3-1</Uid>
+</InstancePath>
+<Position>0.13500000000000012 0 -0.015000000000000006</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Dummy_Motor_V3-2</Uid>
+</InstancePath>
+<Position>0 0.044999999999999998 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident62">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Dummy_Gripper_V3-1</Uid>
+</InstancePath>
+<Position>-0.029999999999999999 -0.014999999999999958 0.030000000000000027</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Payload_V3-1</Uid>
+</InstancePath>
+<Position>-0.014999999999999999 0.014999999999999958 0.014999999999999958</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident63">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Dummy_Gripper_V3-1</Uid>
+</InstancePath>
+<Position>0.015000000000000013 -0.03999999999999998 0.050000000000000044</Position>
+<Axis>-1 0 2.8449465006019636e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Payload_V3-1</Uid>
+</InstancePath>
+<Position>0.014999999999999993 0.015000000000000013 0.014999999999999958</Position>
+<Axis>1 1.3877787807814457e-16 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident64">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Link 2_V3-1</Uid>
+</InstancePath>
+<Position>0.16499999999999998 -0.0097999999999999476 -0.015000000000000006</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Shoulder_Pivot_V3-1</Uid>
+</InstancePath>
+<Position>0 0.035000000000000031 -0.014999999999999996</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident65">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem1^Robot_Arm_Assembly_V3-1</Uid>
+<Uid>Link 4_V3-1</Uid>
+</InstancePath>
+<Position>0.034999999999999976 0.0097999999999999893 0.012399999999999967</Position>
+<Axis>0 0 -1.0000000000000002</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Dummy_Gripper_V3-1</Uid>
+</InstancePath>
+<Position>-0.012499999999999997 -0.012500000000000011 0.020000000000000018</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident66">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem1^Robot_Arm_Assembly_V3-1</Uid>
+<Uid>Link 4_V3-1</Uid>
+</InstancePath>
+<Position>0.034999999999999976 0.012399999999999994 -0.0097999999999999754</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Dummy_Gripper_V3-1</Uid>
+</InstancePath>
+<Position>-0.012500000000000011 0.012500000000000011 0.020000000000000018</Position>
+<Axis>-1 -1.1102230246251565e-16 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+<Assembly name="Assem1^Robot_Arm_Assembly_V3" uid="Assem1^Robot_Arm_Assembly_V3" version="129">
+<ModelUnits mass="kilogram" length="inch"/>
+<AssemblyFile name="Robot_Arm_Assembly_V3.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+</Assemblies>
+<Parts>
+<Part name="Dummy_Gripper_V3" uid="Dummy_Gripper_V3*:*Default" version="160">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Dummy_Gripper_V3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.40000000000000002</Mass>
+<CenterOfMass>0 0 0.030000000000000006</CenterOfMass>
+<Inertia>0.00010795977011494276 0.00041071839080459785 0.00035959770114942549 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Dummy_Gripper_V3_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Dummy_Motor_V3" uid="Dummy_Motor_V3*:*J1_J2 Motor" version="184">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Dummy_Motor_V3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.5</Mass>
+<CenterOfMass>0 0.025282926190320257 0</CenterOfMass>
+<Inertia>0.00020110962532007609 0.0001873643534285153 0.00020110962532007609 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Dummy_Motor_V3_J1_J2 Motor_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.79607843137254897" g="0.82352941176470584" b="0.93725490196078431" a="1"/>
+<Diffuse r="0.79607843137254897" g="0.82352941176470584" b="0.93725490196078431" a="1"/>
+<Specular r="0.39803921568627448" g="0.41176470588235292" b="0.46862745098039216" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Dummy_Motor_V3" uid="Dummy_Motor_V3*:*J3 Motor" version="173">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Dummy_Motor_V3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.40000000000000002</Mass>
+<CenterOfMass>0 0.022865617859026199 0</CenterOfMass>
+<Inertia>0.00013340508688251425 0.00012362977676217261 0.00013340508688251425 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Dummy_Motor_V3_J3 Motor_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.79607843137254897" g="0.82352941176470584" b="0.93725490196078431" a="1"/>
+<Diffuse r="0.79607843137254897" g="0.82352941176470584" b="0.93725490196078431" a="1"/>
+<Specular r="0.39803921568627448" g="0.41176470588235292" b="0.46862745098039216" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Dummy_Motor_V3" uid="Dummy_Motor_V3*:*J4 Motor" version="192">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Dummy_Motor_V3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.25</Mass>
+<CenterOfMass>0 0.017600000000000001 0</CenterOfMass>
+<Inertia>5.0867291666666675e-05 4.9781250000000007e-05 5.0867291666666675e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Dummy_Motor_V3_J4 Motor_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.79607843137254897" g="0.82352941176470584" b="0.93725490196078431" a="1"/>
+<Diffuse r="0.79607843137254897" g="0.82352941176470584" b="0.93725490196078431" a="1"/>
+<Specular r="0.39803921568627448" g="0.41176470588235292" b="0.46862745098039216" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Link 1_V3" uid="Link 1_V3*:*Default&lt;As Machined&gt;" version="204">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Link 1_V3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.3745054617181209</Mass>
+<CenterOfMass>0 0.012676685374079445 0</CenterOfMass>
+<Inertia>0.0058896522952289051 0.0074320703038338772 0.0058896522952289025 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Link 1_V3_Default&lt;As Machined&gt;_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89803921568627454" g="0.91764705882352937" b="0.92941176470588238" a="1"/>
+<Diffuse r="0.89803921568627454" g="0.91764705882352937" b="0.92941176470588238" a="1"/>
+<Specular r="0.44901960784313727" g="0.45882352941176469" b="0.46470588235294119" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Link 2_V3" uid="Link 2_V3*:*Default&lt;As Machined&gt;" version="268">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Link 2_V3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.23512439651881373</Mass>
+<CenterOfMass>0.0006293783667888418 0 0</CenterOfMass>
+<Inertia>5.6950032006263127e-05 0.0021211807145181324 0.0021217618036744185 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Link 2_V3_Default&lt;As Machined&gt;_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89803921568627454" g="0.91764705882352937" b="0.92941176470588238" a="1"/>
+<Diffuse r="0.89803921568627454" g="0.91764705882352937" b="0.92941176470588238" a="1"/>
+<Specular r="0.44901960784313727" g="0.45882352941176469" b="0.46470588235294119" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Link 3_V3" uid="Link 3_V3*:*Default&lt;As Machined&gt;" version="187">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Link 3_V3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.21533834042522604</Mass>
+<CenterOfMass>0.00051847838939084331 0 0</CenterOfMass>
+<Inertia>5.2094881665187736e-05 0.0016261106450133646 0.0016263628058607307 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Link 3_V3_Default&lt;As Machined&gt;_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89803921568627454" g="0.91764705882352937" b="0.92941176470588238" a="1"/>
+<Diffuse r="0.89803921568627454" g="0.91764705882352937" b="0.92941176470588238" a="1"/>
+<Specular r="0.44901960784313727" g="0.45882352941176469" b="0.46470588235294119" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Link 4_V3" uid="Link 4_V3*:*Default&lt;As Machined&gt;" version="179">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Link 4_V3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.050291558558444888</Mass>
+<CenterOfMass>0.00016444594078276963 0 0</CenterOfMass>
+<Inertia>1.2165399704501171e-05 2.6506821734163397e-05 2.6455355784357681e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Link 4_V3_Default&lt;As Machined&gt;_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89803921568627454" g="0.91764705882352937" b="0.92941176470588238" a="1"/>
+<Diffuse r="0.89803921568627454" g="0.91764705882352937" b="0.92941176470588238" a="1"/>
+<Specular r="0.44901960784313727" g="0.45882352941176469" b="0.46470588235294119" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Payload_V3" uid="Payload_V3*:*Default" version="124">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Payload_V3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.25</Mass>
+<CenterOfMass>0 0 0</CenterOfMass>
+<Inertia>3.7499999999999997e-05 3.7499999999999997e-05 3.7499999999999997e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Payload_V3_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Shoulder_Pivot_V3" uid="Shoulder_Pivot_V3*:*Default" version="319">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Shoulder_Pivot_V3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.029388478345740016</Mass>
+<CenterOfMass>0 0.011150621317230509 0</CenterOfMass>
+<Inertia>9.8818301333553929e-06 1.0389849312881505e-05 7.1157874574180144e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Shoulder_Pivot_V3_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.40000000596046448</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>

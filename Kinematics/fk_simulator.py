@@ -36,7 +36,7 @@ if __name__ == "__main__":
                     linewidth=4, markersize=8, markerfacecolor='black', markeredgecolor='white', label='Project Thumb-E')
     tcp_dot, = ax.plot([points[-1, 0]], [points[-1, 1]], [points[-1, 2]], 'r*', markersize=14, label='TCP')
 
-    draw_workspace_box(ax, x_range=[0.2, 0.7], y_range=[-0.7, 0.7], z_range=[0.0, 0.4])
+    draw_workspace_box(ax, x_range=[0.25, 0.6], y_range=[-0.7, 0.7], z_range=[0.0, 0.25])
     ax.scatter([0], [0], [0], color='black', s=100, marker='s', label='Base Origin')
 
     ax.set_xlim([-0.8, 0.8])
