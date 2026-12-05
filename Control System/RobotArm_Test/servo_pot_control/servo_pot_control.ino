@@ -2,7 +2,7 @@
 
 // Pins
 const uint8_t WRIST_SERVO_PIN   = 7;
-const uint8_t GRIPPER_SERVO_PIN = 4;
+const uint8_t GRIPPER_SERVO_PIN = 6;
 const uint8_t WRIST_POT_PIN     = A3;
 const uint8_t GRIPPER_POT_PIN   = A2;
 
