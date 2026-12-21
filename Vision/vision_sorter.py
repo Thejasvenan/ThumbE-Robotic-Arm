@@ -23,14 +23,14 @@ COLOR_RANGES = {
         (np.array([170, 120, 70]), np.array([180, 255, 255]))   # Upper Red
     ],
     'BLUE': [
-        (np.array([100, 150, 70]), np.array([140, 255, 255]))
+        (np.array([100, 120, 70]), np.array([140, 255, 255]))
     ]
 }
 
 # --- 3. VISION PARAMETERS ---
-PICK_ZONE_RECT = (220, 140, 200, 200) # (x, y, w, h) Central 1-inch box location
+PICK_ZONE_RECT = (270, 220, 50, 50) # (x, y, w, h) Central 1-inch box location
 STABILITY_FRAMES = 15                  # Box must stay steady for 15 frames (~0.5s)
-CAMERA_INDEX = 1                       # 0 = first camera, 1 = second camera
+CAMERA_INDEX = 0                      # 0 = first camera, 1 = second camera
 
 cap = cv2.VideoCapture(CAMERA_INDEX)
 if not cap.isOpened():
