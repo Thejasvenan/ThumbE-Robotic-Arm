@@ -85,7 +85,7 @@ The kinematic development includes:
 The mathematical models and simulation programs were developed using **MATLAB** and **Python**.
 
 <p align="center">
-  <img src="Photos%20and%20Videos/Kinematics.png" width="75%">
+  <img src="Photos%20and%20Videos/Kinematics.png" width="45%">
 </p>
 
 The simulation files are available in the [Kinematics](./Kinematics) directory.
@@ -117,7 +117,7 @@ Dynamic simulations were developed to investigate:
 - Dynamic behaviour of the manipulator
 
 <p align="center">
-  <img src="Photos%20and%20Videos/Screenshot%202026-09-17%20172834.png" width="75%">
+  <img src="CAD/Version%203/MBD/New%20Torque%20Analysis%20For%20Mass%20reduction.jpg" width="75%">
 </p>
 
 The associated simulation models are maintained within the [CAD](./CAD) directory.
@@ -221,7 +221,7 @@ The project follows an iterative mechatronic system design methodology, integrat
 ## Prototype Gallery
 
 <p align="center">
-  <img src="Photos%20and%20Videos/Screenshot%202026-12-05%20110555.png" width="45%">
+  <img src="Photos%20and%20Videos/Screenshot%202026-12-05%20110555.png" width="55%">
   <img src="Photos%20and%20Videos/Prototype_02.jpeg" width="45%">
 </p>
 
